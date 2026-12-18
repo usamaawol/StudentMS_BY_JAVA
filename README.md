@@ -267,7 +267,3 @@ Possible enhancements for a later version include:
 
 - **Usama Awol**
 - GitHub: [usamaawol](https://github.com/usamaawol)
-
-## License
-
-No license has been specified for this project yet.
